@@ -31,10 +31,6 @@ Model training and evaluation
 
 Web interface using Flask
 
-Model Accuracy
-
-(Add your actual accuracy here, e.g., 94%)
-
 How to Run the Project
 pip install -r requirements.txt
 python train.py
@@ -42,4 +38,5 @@ python app.py
 
 
 Then open:
+
 http://127.0.0.1:5000/
